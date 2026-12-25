@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-25T19:15:47Z",
-  "count": 221,
+  "updated": "2026-12-25T19:31:03Z",
+  "count": 222,
   "points": [
+    {
+      "id": "ci41380327",
+      "lon": -116.63833,
+      "lat": 33.41783,
+      "depth": 6.85,
+      "mag": 0.31,
+      "place": "15 km N of Warner Springs, CA",
+      "time": 1798226679050,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380327"
+    },
     {
       "id": "nc75484121",
       "lon": -122.808670043945,
@@ -42,6 +52,16 @@
       "place": "6 km WNW of Cobb, CA",
       "time": 1798224559360,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484111"
+    },
+    {
+      "id": "pr71542203",
+      "lon": -66.1445,
+      "lat": 17.964,
+      "depth": 16.29,
+      "mag": 1.94,
+      "place": "2 km ENE of Jobos, Puerto Rico",
+      "time": 1798224296530,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542203"
     },
     {
       "id": "hv75089357",
@@ -2202,16 +2222,6 @@
       "place": "52 km WNW of Nanwalek, Alaska",
       "time": 1798141106424,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkxcop"
-    },
-    {
-      "id": "aka2026zkwmot",
-      "lon": -150.801,
-      "lat": 58.404,
-      "depth": 5.1,
-      "mag": 2.7,
-      "place": "113 km ENE of Ouzinkie, Alaska",
-      "time": 1798139980014,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkwmot"
     }
   ]
 }
