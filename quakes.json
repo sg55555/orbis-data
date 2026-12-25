@@ -1,8 +1,28 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-25T12:01:16Z",
-  "count": 226,
+  "updated": "2026-12-25T12:15:45Z",
+  "count": 227,
   "points": [
+    {
+      "id": "ci41380167",
+      "lon": -117.82067,
+      "lat": 33.74167,
+      "depth": 12.48,
+      "mag": 0.78,
+      "place": "1 km SE of Tustin, CA",
+      "time": 1798200237100,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380167"
+    },
+    {
+      "id": "aka2026zmdynh",
+      "lon": -147.679,
+      "lat": 61.258,
+      "depth": 1.7,
+      "mag": 1.1,
+      "place": "61 km S of Glacier View, Alaska",
+      "time": 1798200192398,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmdynh"
+    },
     {
       "id": "hv75089292",
       "lon": -155.269668579102,
@@ -22,6 +42,16 @@
       "place": "1 km SSW of Redwood Valley, CA",
       "time": 1798199502720,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483916"
+    },
+    {
+      "id": "us7000u8gw",
+      "lon": -27.7758,
+      "lat": -56.0527,
+      "depth": 114.591,
+      "mag": 5,
+      "place": "South Sandwich Islands region",
+      "time": 1798199156417,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw"
     },
     {
       "id": "ci41380159",
@@ -2242,26 +2272,6 @@
       "place": "109 km S of Adak, Alaska",
       "time": 1798114929799,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkiojv"
-    },
-    {
-      "id": "nc75483506",
-      "lon": -121.949836730957,
-      "lat": 37.791332244873,
-      "depth": 7.94999980926514,
-      "mag": 2,
-      "place": "3 km ENE of San Ramon, CA",
-      "time": 1798114003790,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483506"
-    },
-    {
-      "id": "ci41379791",
-      "lon": -117.59817,
-      "lat": 34.03783,
-      "depth": 3.76,
-      "mag": 1.06,
-      "place": "3 km ESE of Ontario, CA",
-      "time": 1798113710070,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379791"
     }
   ]
 }
