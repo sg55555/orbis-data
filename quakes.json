@@ -1,8 +1,28 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-25T15:31:03Z",
+  "updated": "2026-12-25T15:45:49Z",
   "count": 213,
   "points": [
+    {
+      "id": "nc75484006",
+      "lon": -122.730163574219,
+      "lat": 38.7403335571289,
+      "depth": 5.01999998092651,
+      "mag": 0.75,
+      "place": "5 km SSE of The Geysers, CA",
+      "time": 1798213102490,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484006"
+    },
+    {
+      "id": "nc75484001",
+      "lon": -122.773330688477,
+      "lat": 38.7996673583984,
+      "depth": 1.36000001430511,
+      "mag": 0.72,
+      "place": "3 km NNW of The Geysers, CA",
+      "time": 1798213004660,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484001"
+    },
     {
       "id": "nc75483991",
       "lon": -122.713668823242,
@@ -35,10 +55,10 @@
     },
     {
       "id": "uw714153341",
-      "lon": -121.898666381836,
-      "lat": 47.0449981689453,
-      "depth": 16.1800003051758,
-      "mag": 2.37667655944824,
+      "lon": -121.8965,
+      "lat": 47.0475,
+      "depth": 15.91,
+      "mag": 1.98,
       "place": "12 km ESE of Carbonado, Washington",
       "time": 1798211976510,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714153341"
@@ -2112,26 +2132,6 @@
       "place": "2 km NE of San Ramon, CA",
       "time": 1798127348040,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483591"
-    },
-    {
-      "id": "aka2026zkpdjn",
-      "lon": -149.768,
-      "lat": 62.724,
-      "depth": 63.4,
-      "mag": 1.7,
-      "place": "35 km NNE of Chase, Alaska",
-      "time": 1798126761825,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkpdjn"
-    },
-    {
-      "id": "nn00928550",
-      "lon": -119.0861,
-      "lat": 39.2911,
-      "depth": 5.672,
-      "mag": 1.53,
-      "place": "18 km SE of Silver Springs, Nevada",
-      "time": 1798126308828,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928550"
     }
   ]
 }
