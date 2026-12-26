@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T03:15:49Z",
-  "count": 236,
+  "updated": "2026-12-26T03:31:02Z",
+  "count": 235,
   "points": [
+    {
+      "id": "ci41380495",
+      "lon": -117.49683,
+      "lat": 35.6605,
+      "depth": 4.26,
+      "mag": 0.68,
+      "place": "15 km SW of Searles Valley, CA",
+      "time": 1798254843260,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380495"
+    },
     {
       "id": "aka2026zniamh",
       "lon": -138.939,
@@ -132,6 +142,16 @@
       "place": "7 km NW of The Geysers, CA",
       "time": 1798250620930,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484211"
+    },
+    {
+      "id": "us7000u8l1",
+      "lon": 131.4107,
+      "lat": 31.3369,
+      "depth": 48.744,
+      "mag": 4.6,
+      "place": "23 km SE of Kushima, Japan",
+      "time": 1798250036838,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1"
     },
     {
       "id": "ci41380479",
@@ -2254,6 +2274,16 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlplel"
     },
     {
+      "id": "av94564263",
+      "lon": -153.092833333333,
+      "lat": 60.0311666666667,
+      "depth": -1.49,
+      "mag": 0.13,
+      "place": "62 km ENE of Pedro Bay, Alaska",
+      "time": 1798173742590,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94564263"
+    },
+    {
       "id": "ci41380047",
       "lon": -116.44283,
       "lat": 33.4755,
@@ -2322,46 +2352,6 @@
       "place": "89 km W of Adak, Alaska",
       "time": 1798169649380,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070434"
-    },
-    {
-      "id": "pr71542113",
-      "lon": -66.8495,
-      "lat": 17.9525,
-      "depth": 11.87,
-      "mag": 2.23,
-      "place": "5 km SE of Maria Antonia, Puerto Rico",
-      "time": 1798169407410,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542113"
-    },
-    {
-      "id": "us7000u8ep",
-      "lon": -66.6767,
-      "lat": -21.6658,
-      "depth": 236.364,
-      "mag": 4.5,
-      "place": "93 km SSW of Atocha, Bolivia",
-      "time": 1798169353181,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep"
-    },
-    {
-      "id": "aka2026zlmuda",
-      "lon": -175.965,
-      "lat": 51.572,
-      "depth": 48.2,
-      "mag": 3,
-      "place": "57 km SE of Adak, Alaska",
-      "time": 1798169302400,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlmuda"
-    },
-    {
-      "id": "aka2026zlmkxn",
-      "lon": -154.95,
-      "lat": 60.603,
-      "depth": 70.7,
-      "mag": 1.9,
-      "place": "56 km NW of Port Alsworth, Alaska",
-      "time": 1798168664130,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlmkxn"
     }
   ]
 }
