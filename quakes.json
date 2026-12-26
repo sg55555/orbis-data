@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T09:31:09Z",
+  "updated": "2026-12-26T09:45:49Z",
   "count": 257,
   "points": [
+    {
+      "id": "nc75484346",
+      "lon": -122.793334960938,
+      "lat": 38.8331680297852,
+      "depth": 2.42000007629395,
+      "mag": 1.24,
+      "place": "6 km WNW of Cobb, CA",
+      "time": 1798278013460,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484346"
+    },
     {
       "id": "aka2026znuvkx",
       "lon": -151.205,
@@ -102,6 +112,16 @@
       "place": "0 km WNW of Yunjin, China",
       "time": 1798275487116,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq"
+    },
+    {
+      "id": "us7000u8mn",
+      "lon": 76.4055,
+      "lat": 32.9365,
+      "depth": 21.843,
+      "mag": 4.6,
+      "place": "49 km NNE of Chamba, India",
+      "time": 1798275365974,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn"
     },
     {
       "id": "aka2026zntmdi",
@@ -2552,26 +2572,6 @@
       "place": "12 km SSE of Fern Forest, Hawaii",
       "time": 1798192344160,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75089267"
-    },
-    {
-      "id": "av94564538",
-      "lon": -152.358833333333,
-      "lat": 61.295,
-      "depth": 2.71,
-      "mag": -0.35,
-      "place": "70 km WNW of Tyonek, Alaska",
-      "time": 1798191842000,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94564538"
-    },
-    {
-      "id": "aka2026zlzfhv",
-      "lon": -156.408,
-      "lat": 58.147,
-      "depth": 0.8,
-      "mag": 1.6,
-      "place": "57 km E of Egegik, Alaska",
-      "time": 1798191666182,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlzfhv"
     }
   ]
 }
