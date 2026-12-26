@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T00:46:03Z",
-  "count": 237,
+  "updated": "2026-12-26T01:01:12Z",
+  "count": 236,
   "points": [
+    {
+      "id": "ci41380463",
+      "lon": -116.72383,
+      "lat": 33.69733,
+      "depth": 17.51,
+      "mag": 1.18,
+      "place": "5 km S of Idyllwild, CA",
+      "time": 1798246710290,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380463"
+    },
     {
       "id": "ci41380455",
       "lon": -116.84967,
@@ -2352,26 +2362,6 @@
       "place": "10 km WNW of The Geysers, CA",
       "time": 1798160517680,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483741"
-    },
-    {
-      "id": "aka2026zlhtcx",
-      "lon": -152.859,
-      "lat": 60.13,
-      "depth": 119.2,
-      "mag": 1.7,
-      "place": "66 km WNW of Happy Valley, Alaska",
-      "time": 1798160227599,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlhtcx"
-    },
-    {
-      "id": "nc75483736",
-      "lon": -121.032997131348,
-      "lat": 35.6386680603027,
-      "depth": 4.28999996185303,
-      "mag": 1.42,
-      "place": "9 km NNE of Cambria, CA",
-      "time": 1798159534950,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483736"
     }
   ]
 }
