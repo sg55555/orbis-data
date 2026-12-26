@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T04:31:03Z",
-  "count": 243,
+  "updated": "2026-12-26T04:45:46Z",
+  "count": 241,
   "points": [
+    {
+      "id": "ci41380519",
+      "lon": -116.75467,
+      "lat": 33.66667,
+      "depth": 13.58,
+      "mag": 0.57,
+      "place": "9 km SSW of Idyllwild, CA",
+      "time": 1798259954740,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380519"
+    },
     {
       "id": "aka2026znkdvm",
       "lon": -150.753,
@@ -2402,36 +2412,6 @@
       "place": "16 km NNE of Whittier, Alaska",
       "time": 1798174079694,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlplel"
-    },
-    {
-      "id": "av94564263",
-      "lon": -153.092833333333,
-      "lat": 60.0311666666667,
-      "depth": -1.49,
-      "mag": 0.13,
-      "place": "62 km ENE of Pedro Bay, Alaska",
-      "time": 1798173742590,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94564263"
-    },
-    {
-      "id": "ci41380047",
-      "lon": -116.44283,
-      "lat": 33.4755,
-      "depth": 11.18,
-      "mag": 0.53,
-      "place": "23 km ESE of Anza, CA",
-      "time": 1798173510960,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380047"
-    },
-    {
-      "id": "nc75483821",
-      "lon": -124.650665283203,
-      "lat": 40.5110015869141,
-      "depth": 23.7299995422363,
-      "mag": 2.67,
-      "place": "33 km WSW of Ferndale, CA",
-      "time": 1798173195640,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483821"
     }
   ]
 }
