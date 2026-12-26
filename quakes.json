@@ -1,16 +1,36 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T12:01:14Z",
-  "count": 247,
+  "updated": "2026-12-26T12:15:53Z",
+  "count": 246,
   "points": [
     {
+      "id": "ci41380759",
+      "lon": -116.10317,
+      "lat": 33.238,
+      "depth": 6.25,
+      "mag": 0.85,
+      "place": "11 km NNE of Ocotillo Wells, CA",
+      "time": 1798286723190,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380759"
+    },
+    {
+      "id": "ci41380743",
+      "lon": -116.70417,
+      "lat": 33.53967,
+      "depth": 6.35,
+      "mag": 0.11,
+      "place": "3 km WSW of Anza, CA",
+      "time": 1798286401620,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380743"
+    },
+    {
       "id": "ci41380735",
-      "lon": -115.88084,
-      "lat": 32.96517,
-      "depth": 7.99,
-      "mag": 1.06,
-      "place": "25 km WSW of Westmorland, CA",
-      "time": 1798286322210,
+      "lon": -115.894,
+      "lat": 32.9635,
+      "depth": 6.41,
+      "mag": 1.08,
+      "place": "27 km WSW of Westmorland, CA",
+      "time": 1798286322230,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380735"
     },
     {
@@ -2442,36 +2462,6 @@
       "place": "54 km ENE of Pedro Bay, Alaska",
       "time": 1798201669193,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmeuai"
-    },
-    {
-      "id": "ci41380167",
-      "lon": -117.82067,
-      "lat": 33.74167,
-      "depth": 12.48,
-      "mag": 0.78,
-      "place": "1 km SE of Tustin, CA",
-      "time": 1798200237100,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380167"
-    },
-    {
-      "id": "aka2026zmdynh",
-      "lon": -147.679,
-      "lat": 61.258,
-      "depth": 1.7,
-      "mag": 1.1,
-      "place": "61 km S of Glacier View, Alaska",
-      "time": 1798200192398,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmdynh"
-    },
-    {
-      "id": "aka2026zmdyjy",
-      "lon": -153.619,
-      "lat": 53.855,
-      "depth": 20,
-      "mag": 3.4,
-      "place": "south of Alaska",
-      "time": 1798200164613,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmdyjy"
     }
   ]
 }
