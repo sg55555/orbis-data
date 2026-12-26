@@ -1,8 +1,38 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T10:31:05Z",
+  "updated": "2026-12-26T10:45:50Z",
   "count": 251,
   "points": [
+    {
+      "id": "nc75484356",
+      "lon": -118.549163818359,
+      "lat": 37.4166679382324,
+      "depth": 9.63000011444092,
+      "mag": 2.27,
+      "place": "4 km E of Round Valley, CA",
+      "time": 1798281411120,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484356"
+    },
+    {
+      "id": "hv75089662",
+      "lon": -155.519165039062,
+      "lat": 19.1515007019043,
+      "depth": 30.8099994659424,
+      "mag": 1.95,
+      "place": "7 km SW of Pāhala, Hawaii",
+      "time": 1798281277340,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75089662"
+    },
+    {
+      "id": "ci41380671",
+      "lon": -116.1025,
+      "lat": 33.24033,
+      "depth": 8.88,
+      "mag": 0.8,
+      "place": "11 km NNE of Ocotillo Wells, CA",
+      "time": 1798280938780,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380671"
+    },
     {
       "id": "aka2026znwvct",
       "lon": -152.755,
@@ -35,12 +65,12 @@
     },
     {
       "id": "nm60629736",
-      "lon": -89.4778366088867,
-      "lat": 36.2459983825684,
-      "depth": 10.2399997711182,
-      "mag": 3.73000002,
+      "lon": -89.4778333333333,
+      "lat": 36.2438333333333,
+      "depth": 9.91,
+      "mag": 3.7,
       "place": "2 km SSE of Ridgely, Tennessee",
-      "time": 1798279851140,
+      "time": 1798279851160,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736"
     },
     {
@@ -2482,36 +2512,6 @@
       "place": "33 km NW of Whites City, New Mexico",
       "time": 1798195680641,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gl"
-    },
-    {
-      "id": "nc75483886",
-      "lon": -121.806167602539,
-      "lat": 37.5883331298828,
-      "depth": 19.0499992370605,
-      "mag": 1.19,
-      "place": "8 km ESE of Sunol, CA",
-      "time": 1798195429720,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483886"
-    },
-    {
-      "id": "aka2026zmbfnd",
-      "lon": -155.383,
-      "lat": 57.254,
-      "depth": 78.8,
-      "mag": 1.9,
-      "place": "65 km WSW of Karluk, Alaska",
-      "time": 1798195279534,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmbfnd"
-    },
-    {
-      "id": "aka2026zmbewo",
-      "lon": -150.814,
-      "lat": 63.13,
-      "depth": 126.8,
-      "mag": 2.4,
-      "place": "64 km SE of Denali National Park, Alaska",
-      "time": 1798195219655,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmbewo"
     }
   ]
 }
