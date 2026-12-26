@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T06:01:17Z",
-  "count": 242,
+  "updated": "2026-12-26T06:15:49Z",
+  "count": 243,
   "points": [
+    {
+      "id": "aka2026znocsu",
+      "lon": -157.6,
+      "lat": 56.101,
+      "depth": 28.5,
+      "mag": 2.3,
+      "place": "54 km ESE of Chignik, Alaska",
+      "time": 1798265258107,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znocsu"
+    },
     {
       "id": "aka2026znnsis",
       "lon": -150.367,
@@ -22,6 +32,16 @@
       "place": "5 km WSW of Idyllwild, CA",
       "time": 1798263644240,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380535"
+    },
+    {
+      "id": "aka2026znnbix",
+      "lon": -153.677,
+      "lat": 58.798,
+      "depth": 12.5,
+      "mag": 2.1,
+      "place": "93 km NNW of Aleneva, Alaska",
+      "time": 1798263359122,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znnbix"
     },
     {
       "id": "nc75484281",
@@ -2412,16 +2432,6 @@
       "place": "32 km NNE of Amboy, Washington",
       "time": 1798180232200,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714153321"
-    },
-    {
-      "id": "nc75483831",
-      "lon": -122.81583404541,
-      "lat": 38.8151664733887,
-      "depth": 2.92000007629395,
-      "mag": 1.21,
-      "place": "7 km NW of The Geysers, CA",
-      "time": 1798179119410,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483831"
     }
   ]
 }
