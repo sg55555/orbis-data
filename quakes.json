@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2026-12-26T03:31:02Z",
-  "count": 235,
+  "updated": "2026-12-26T03:45:48Z",
+  "count": 236,
   "points": [
+    {
+      "id": "nc75484246",
+      "lon": -122.8193359375,
+      "lat": 38.8308334350586,
+      "depth": 1.91999995708466,
+      "mag": 0.83,
+      "place": "8 km NW of The Geysers, CA",
+      "time": 1798256316220,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484246"
+    },
     {
       "id": "ci41380495",
       "lon": -117.49683,
@@ -52,6 +62,16 @@
       "place": "66 km WNW of Beluga, Alaska",
       "time": 1798253334757,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znhmmm"
+    },
+    {
+      "id": "us7000u8l8",
+      "lon": 127.6024,
+      "lat": -7.5411,
+      "depth": 408.564,
+      "mag": 4.1,
+      "place": "127 km NNE of Lospalos, Timor Leste",
+      "time": 1798253231850,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l8"
     },
     {
       "id": "us7000u8l6",
@@ -235,12 +255,12 @@
     },
     {
       "id": "aka2026zncyos",
-      "lon": -148.11,
-      "lat": 61.607,
-      "depth": 6.3,
-      "mag": 1.2,
-      "place": "28 km SE of Chickaloon, Alaska",
-      "time": 1798245175266,
+      "lon": -148.131,
+      "lat": 61.648,
+      "depth": 18.5,
+      "mag": 1.3,
+      "place": "24 km SE of Chickaloon, Alaska",
+      "time": 1798245174873,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zncyos"
     },
     {
@@ -2342,16 +2362,6 @@
       "place": "21 km SE of Pinnacles, CA",
       "time": 1798170865430,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483806"
-    },
-    {
-      "id": "av93070434",
-      "lon": -177.929666666667,
-      "lat": 51.8495,
-      "depth": 7.17,
-      "mag": 0.83,
-      "place": "89 km W of Adak, Alaska",
-      "time": 1798169649380,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070434"
     }
   ]
 }
