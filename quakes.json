@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T14:01:10Z",
+  "updated": "2027-01-01T14:16:02Z",
   "count": 180,
   "points": [
+    {
+      "id": "nc75486631",
+      "lon": -121.182502746582,
+      "lat": 36.5803337097168,
+      "depth": 5.07000017166138,
+      "mag": 0.99,
+      "place": "6 km NNW of Pinnacles, CA",
+      "time": 1798812429200,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486631"
+    },
     {
       "id": "aka2027abbzaz",
       "lon": -152.886,
@@ -812,6 +822,16 @@
       "place": "45 km WSW of Cantwell, Alaska",
       "time": 1798771682713,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aafpsi"
+    },
+    {
+      "id": "nm60629936",
+      "lon": -89.4826666666667,
+      "lat": 36.3003333333333,
+      "depth": 6.91,
+      "mag": 2.3,
+      "place": "4 km N of Ridgely, Tennessee",
+      "time": 1798770565640,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629936"
     },
     {
       "id": "ci41382663",
@@ -1782,26 +1802,6 @@
       "place": "31 km W of Hebgen Lake Estates, Montana",
       "time": 1798726767060,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90222868"
-    },
-    {
-      "id": "av94572788",
-      "lon": -155.3385,
-      "lat": 58.1193333333333,
-      "depth": 0.64,
-      "mag": 0.08,
-      "place": "80 km NW of Karluk, Alaska",
-      "time": 1798726094030,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94572788"
-    },
-    {
-      "id": "av94572778",
-      "lon": -155.339166666667,
-      "lat": 58.118,
-      "depth": 0.05,
-      "mag": 0.28,
-      "place": "80 km NW of Karluk, Alaska",
-      "time": 1798725922110,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94572778"
     }
   ]
 }
