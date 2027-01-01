@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T23:01:12Z",
-  "count": 169,
+  "updated": "2027-01-01T23:15:43Z",
+  "count": 168,
   "points": [
+    {
+      "id": "nc75486851",
+      "lon": -122.807334899902,
+      "lat": 38.8261680603027,
+      "depth": 2.85999989509583,
+      "mag": 0.65,
+      "place": "7 km NW of The Geysers, CA",
+      "time": 1798844363680,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486851"
+    },
     {
       "id": "ci41382863",
       "lon": -118.47967,
@@ -22,6 +32,16 @@
       "place": "106 km N of Suárez, Puerto Rico",
       "time": 1798843449200,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542788"
+    },
+    {
+      "id": "us7000u9tn",
+      "lon": 161.2215,
+      "lat": -10.2383,
+      "depth": 48.88,
+      "mag": 5.4,
+      "place": "80 km WNW of Kirakira, Solomon Islands",
+      "time": 1798843413385,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
     },
     {
       "id": "ci41382855",
@@ -1662,36 +1682,6 @@
       "place": "59 km WNW of Valdez, Alaska",
       "time": 1798759479534,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zycuun"
-    },
-    {
-      "id": "aka2026zyclxf",
-      "lon": -155.389,
-      "lat": 58.166,
-      "depth": 5,
-      "mag": 1,
-      "place": "86 km NW of Karluk, Alaska",
-      "time": 1798758863926,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zyclxf"
-    },
-    {
-      "id": "nm60629931",
-      "lon": -89.4845,
-      "lat": 36.2988333333333,
-      "depth": 6.71,
-      "mag": 1.52,
-      "place": "3 km N of Ridgely, Tennessee",
-      "time": 1798758256510,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629931"
-    },
-    {
-      "id": "ci41382615",
-      "lon": -118.5095,
-      "lat": 33.83167,
-      "depth": 4.19,
-      "mag": 1.8,
-      "place": "11 km WSW of Hermosa Beach, CA",
-      "time": 1798758227890,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382615"
     }
   ]
 }
