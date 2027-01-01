@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T18:15:45Z",
-  "count": 166,
+  "updated": "2027-01-01T18:31:01Z",
+  "count": 163,
   "points": [
+    {
+      "id": "nc75486706",
+      "lon": -122.839332580566,
+      "lat": 38.8349990844727,
+      "depth": 1.13999998569489,
+      "mag": 0.22,
+      "place": "10 km NW of The Geysers, CA",
+      "time": 1798827907040,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486706"
+    },
     {
       "id": "aka2027abkbhe",
       "lon": -150.958,
@@ -1622,46 +1632,6 @@
       "place": "56 km S of Ivanof Bay, Alaska",
       "time": 1798742084009,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxtabi"
-    },
-    {
-      "id": "mb90222888",
-      "lon": -111.622,
-      "lat": 46.2983333333333,
-      "depth": -2,
-      "mag": 1.47,
-      "place": "8 km WSW of Townsend, Montana",
-      "time": 1798741709690,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90222888"
-    },
-    {
-      "id": "ci41382551",
-      "lon": -118.51667,
-      "lat": 33.83917,
-      "depth": 11.62,
-      "mag": 2.98,
-      "place": "11 km WSW of Manhattan Beach, CA",
-      "time": 1798741580270,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382551"
-    },
-    {
-      "id": "av94573243",
-      "lon": -135.662,
-      "lat": 57.0713333333333,
-      "depth": 5.9,
-      "mag": 0.26,
-      "place": "20 km W of Sitka, Alaska",
-      "time": 1798741404810,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94573243"
-    },
-    {
-      "id": "aka2026zxspps",
-      "lon": -164.257,
-      "lat": 53.713,
-      "depth": 15.6,
-      "mag": 2.8,
-      "place": "110 km ESE of Akutan, Alaska",
-      "time": 1798741130981,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxspps"
     }
   ]
 }
