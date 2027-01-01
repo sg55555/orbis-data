@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T19:15:47Z",
+  "updated": "2027-01-01T19:30:59Z",
   "count": 163,
   "points": [
+    {
+      "id": "nc75486726",
+      "lon": -122.817337036133,
+      "lat": 38.8316650390625,
+      "depth": 1.8400000333786,
+      "mag": 1.09,
+      "place": "8 km NW of The Geysers, CA",
+      "time": 1798831626910,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486726"
+    },
     {
       "id": "hv75092707",
       "lon": -155.095993041992,
@@ -1622,16 +1632,6 @@
       "place": "68 km WNW of Beluga, Alaska",
       "time": 1798745935009,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxvhaz"
-    },
-    {
-      "id": "aka2026zxurwy",
-      "lon": -154.691,
-      "lat": 59.236,
-      "depth": 9.8,
-      "mag": 2.3,
-      "place": "23 km SSE of Kokhanok, Alaska",
-      "time": 1798744886987,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxurwy"
     }
   ]
 }
