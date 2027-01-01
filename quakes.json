@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T16:45:43Z",
-  "count": 174,
+  "updated": "2027-01-01T17:01:24Z",
+  "count": 173,
   "points": [
+    {
+      "id": "nc75486666",
+      "lon": -118.81233215332,
+      "lat": 37.454833984375,
+      "depth": 6.3899998664856,
+      "mag": 2.46,
+      "place": "17 km SW of Toms Place, CA",
+      "time": 1798822507790,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486666"
+    },
     {
       "id": "nc75486661",
       "lon": -121.508331298828,
@@ -1722,26 +1732,6 @@
       "place": "21 km NNW of Willow, Alaska",
       "time": 1798736888197,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxqghw"
-    },
-    {
-      "id": "nc75486251",
-      "lon": -122.707832336426,
-      "lat": 38.0081672668457,
-      "depth": 10.5100002288818,
-      "mag": 1.5,
-      "place": "2 km SW of Lagunitas-Forest Knolls, CA",
-      "time": 1798736472140,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486251"
-    },
-    {
-      "id": "mb90222873",
-      "lon": -112.466833333333,
-      "lat": 45.9985,
-      "depth": -2,
-      "mag": 1.13,
-      "place": "5 km E of Butte, Montana",
-      "time": 1798736434480,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90222873"
     }
   ]
 }
