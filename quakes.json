@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T13:01:09Z",
-  "count": 180,
+  "updated": "2027-01-01T13:15:42Z",
+  "count": 177,
   "points": [
+    {
+      "id": "ci41382783",
+      "lon": -118.52667,
+      "lat": 33.83117,
+      "depth": 8.8,
+      "mag": 1.68,
+      "place": "12 km WSW of Manhattan Beach, CA",
+      "time": 1798808535630,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382783"
+    },
     {
       "id": "nc75486611",
       "lon": -122.061332702637,
@@ -1762,46 +1772,6 @@
       "place": "15 km WNW of Nikiski, Alaska",
       "time": 1798723896816,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zxjapt"
-    },
-    {
-      "id": "hv75092207",
-      "lon": -155.424331665039,
-      "lat": 19.1280002593994,
-      "depth": 32.5800018310547,
-      "mag": 1.82,
-      "place": "10 km SE of Pāhala, Hawaii",
-      "time": 1798722816590,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092207"
-    },
-    {
-      "id": "hv75092202",
-      "lon": -155.331166666667,
-      "lat": 19.1461666666667,
-      "depth": 45.7,
-      "mag": 1.77,
-      "place": "16 km ESE of Pāhala, Hawaii",
-      "time": 1798722634110,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092202"
-    },
-    {
-      "id": "hv75092197",
-      "lon": -155.324829101562,
-      "lat": 19.1888332366943,
-      "depth": 44.0200004577637,
-      "mag": 1.83,
-      "place": "16 km E of Pāhala, Hawaii",
-      "time": 1798722566890,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092197"
-    },
-    {
-      "id": "us7000u9l8",
-      "lon": 19.781,
-      "lat": 37.7929,
-      "depth": 10,
-      "mag": 4.7,
-      "place": "73 km SW of Lixoúri, Greece",
-      "time": 1798722165928,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8"
     }
   ]
 }
