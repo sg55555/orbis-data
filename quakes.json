@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-01T21:15:51Z",
-  "count": 170,
+  "updated": "2027-01-01T21:30:56Z",
+  "count": 171,
   "points": [
+    {
+      "id": "aka2027abqrcs",
+      "lon": -152.32,
+      "lat": 61.295,
+      "depth": 5,
+      "mag": 0.9,
+      "place": "68 km WNW of Tyonek, Alaska",
+      "time": 1798838349196,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abqrcs"
+    },
     {
       "id": "aka2027abqbvf",
       "lon": -153.454,
@@ -1284,6 +1294,16 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aafpsi"
     },
     {
+      "id": "av93070624",
+      "lon": -166.635666666667,
+      "lat": 53.8955,
+      "depth": 6.61,
+      "mag": -0.3,
+      "place": "6 km W of Dutch Harbor, Alaska",
+      "time": 1798770763810,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070624"
+    },
+    {
       "id": "nm60629936",
       "lon": -89.4826666666667,
       "lat": 36.3003333333333,
@@ -1692,16 +1712,6 @@
       "place": "1 km NE of The Geysers, CA",
       "time": 1798752686650,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486336"
-    },
-    {
-      "id": "nc75486331",
-      "lon": -118.751998901367,
-      "lat": 37.1068344116211,
-      "depth": 4.44999980926514,
-      "mag": 1.48,
-      "place": "37 km SSW of Round Valley, CA",
-      "time": 1798751890120,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486331"
     }
   ]
 }
