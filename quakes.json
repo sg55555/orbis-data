@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T07:15:43Z",
-  "count": 178,
+  "updated": "2027-01-02T07:30:59Z",
+  "count": 176,
   "points": [
+    {
+      "id": "nn00928738",
+      "lon": -118.6207,
+      "lat": 38.7258,
+      "depth": 15.0225,
+      "mag": 1.93,
+      "place": "14 km NE of Walker Lake, Nevada",
+      "time": 1798874113671,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928738"
+    },
     {
       "id": "ci41382943",
       "lon": -118.47683,
@@ -132,6 +142,16 @@
       "place": "91 km NNW of Aleneva, Alaska",
       "time": 1798868421592,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027achjrr"
+    },
+    {
+      "id": "us7000u9ue",
+      "lon": -82.7056,
+      "lat": 6.1973,
+      "depth": 10,
+      "mag": 4.6,
+      "place": "203 km S of Burica, Panama",
+      "time": 1798866233849,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue"
     },
     {
       "id": "aka2027acgeaz",
@@ -1742,46 +1762,6 @@
       "place": "3 km WSW of Cobb, CA",
       "time": 1798788849710,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486491"
-    },
-    {
-      "id": "ci41382695",
-      "lon": -116.70733,
-      "lat": 33.53467,
-      "depth": 6.08,
-      "mag": 1.02,
-      "place": "4 km SW of Anza, CA",
-      "time": 1798788588000,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382695"
-    },
-    {
-      "id": "aka2027aaoywe",
-      "lon": -151.204,
-      "lat": 58.088,
-      "depth": 21.7,
-      "mag": 2.9,
-      "place": "78 km ENE of Kodiak, Alaska",
-      "time": 1798788497876,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaoywe"
-    },
-    {
-      "id": "hv75092552",
-      "lon": -155.509994506836,
-      "lat": 19.1526660919189,
-      "depth": 32.2599983215332,
-      "mag": 1.93,
-      "place": "6 km SSW of Pāhala, Hawaii",
-      "time": 1798788427310,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092552"
-    },
-    {
-      "id": "us7000u9qk",
-      "lon": -112.9645,
-      "lat": 44.5917,
-      "depth": 10,
-      "mag": 2.5,
-      "place": "29 km W of Lima, Montana",
-      "time": 1798788227902,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qk"
     }
   ]
 }
