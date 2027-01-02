@@ -1,16 +1,26 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T04:31:00Z",
-  "count": 182,
+  "updated": "2027-01-02T04:45:42Z",
+  "count": 180,
   "points": [
     {
-      "id": "aka2027acezdo",
-      "lon": -151.987,
+      "id": "aka2027acfldb",
+      "lon": -152.246,
       "lat": 61.371,
-      "depth": 89.9,
-      "mag": 1.5,
-      "place": "54 km WNW of Beluga, Alaska",
-      "time": 1798864091753,
+      "depth": 5,
+      "mag": 0.8,
+      "place": "67 km WNW of Beluga, Alaska",
+      "time": 1798864922618,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acfldb"
+    },
+    {
+      "id": "aka2027acezdo",
+      "lon": -151.941,
+      "lat": 61.372,
+      "depth": 88.9,
+      "mag": 1.8,
+      "place": "52 km WNW of Beluga, Alaska",
+      "time": 1798864091866,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acezdo"
     },
     {
@@ -1215,12 +1225,12 @@
     },
     {
       "id": "av93070629",
-      "lon": -164.6665,
-      "lat": 54.4833333333333,
-      "depth": 2.01,
-      "mag": 0.3,
-      "place": "81 km ENE of Akutan, Alaska",
-      "time": 1798802724820,
+      "lon": -164.7165,
+      "lat": 54.4646666666667,
+      "depth": 5.45,
+      "mag": 0.42,
+      "place": "78 km ENE of Akutan, Alaska",
+      "time": 1798802724410,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070629"
     },
     {
@@ -1792,36 +1802,6 @@
       "place": "5 km WSW of Anza, CA",
       "time": 1798780047850,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382687"
-    },
-    {
-      "id": "aka2027aajmlp",
-      "lon": -138.941,
-      "lat": 59.594,
-      "depth": 8.4,
-      "mag": 2.9,
-      "place": "44 km E of Yakutat, Alaska",
-      "time": 1798778647691,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aajmlp"
-    },
-    {
-      "id": "nc75486431",
-      "lon": -122.803001403809,
-      "lat": 38.7985000610352,
-      "depth": 1.47000002861023,
-      "mag": 1.03,
-      "place": "5 km WNW of The Geysers, CA",
-      "time": 1798778623620,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486431"
-    },
-    {
-      "id": "ci41382679",
-      "lon": -118.4905,
-      "lat": 34.26617,
-      "depth": 12.22,
-      "mag": 1.47,
-      "place": "1 km ESE of Granada Hills, CA",
-      "time": 1798778487300,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382679"
     }
   ]
 }
