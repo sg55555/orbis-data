@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T11:15:45Z",
-  "count": 176,
+  "updated": "2027-01-02T11:31:18Z",
+  "count": 172,
   "points": [
+    {
+      "id": "ci41382991",
+      "lon": -116.762,
+      "lat": 33.29683,
+      "depth": 11.28,
+      "mag": 0.84,
+      "place": "6 km N of Lake Henshaw, CA",
+      "time": 1798889000840,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382991"
+    },
     {
       "id": "ci41382983",
       "lon": -116.6525,
@@ -1712,56 +1722,6 @@
       "place": "10 km WSW of Manhattan Beach, CA",
       "time": 1798805023090,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382775"
-    },
-    {
-      "id": "av93070629",
-      "lon": -164.7165,
-      "lat": 54.4646666666667,
-      "depth": 5.45,
-      "mag": 0.42,
-      "place": "78 km ENE of Akutan, Alaska",
-      "time": 1798802724410,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070629"
-    },
-    {
-      "id": "nc75486596",
-      "lon": -122.853164672852,
-      "lat": 38.8286666870117,
-      "depth": 2.00999999046326,
-      "mag": 0.72,
-      "place": "10 km NW of The Geysers, CA",
-      "time": 1798802559800,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486596"
-    },
-    {
-      "id": "nc75486591",
-      "lon": -122.84733581543,
-      "lat": 38.84716796875,
-      "depth": 1.82000005245209,
-      "mag": 0.58,
-      "place": "11 km NW of The Geysers, CA",
-      "time": 1798802491260,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486591"
-    },
-    {
-      "id": "aka2027aawrwo",
-      "lon": -151.161,
-      "lat": 62.029,
-      "depth": 78.2,
-      "mag": 1.8,
-      "place": "13 km ENE of Skwentna, Alaska",
-      "time": 1798802425789,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aawrwo"
-    },
-    {
-      "id": "hv75092577",
-      "lon": -155.507659912109,
-      "lat": 18.8381671905518,
-      "depth": 16.3199996948242,
-      "mag": 1.71,
-      "place": "26 km SSE of Naalehu, Hawaii",
-      "time": 1798802322460,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75092577"
     }
   ]
 }
