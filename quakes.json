@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T03:46:07Z",
-  "count": 182,
+  "updated": "2027-01-02T04:01:11Z",
+  "count": 178,
   "points": [
+    {
+      "id": "aka2027acdybm",
+      "lon": -152.453,
+      "lat": 60.339,
+      "depth": 103.3,
+      "mag": 1.5,
+      "place": "54 km NW of Ninilchik, Alaska",
+      "time": 1798862209803,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acdybm"
+    },
     {
       "id": "nc75486931",
       "lon": -122.803665161133,
@@ -622,6 +632,16 @@
       "place": "7 km E of Cloverdale, CA",
       "time": 1798833813140,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486736"
+    },
+    {
+      "id": "av93070634",
+      "lon": -135.726333333333,
+      "lat": 57.0945,
+      "depth": 8.26,
+      "mag": 0.29,
+      "place": "24 km W of Sitka, Alaska",
+      "time": 1798833616930,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av93070634"
     },
     {
       "id": "us7000u9sy",
@@ -1762,66 +1782,6 @@
       "place": "66 km ENE of Pedro Bay, Alaska",
       "time": 1798776288770,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94573918"
-    },
-    {
-      "id": "nc75486426",
-      "lon": -122.822166442871,
-      "lat": 38.8325004577637,
-      "depth": -0.0299999993294477,
-      "mag": 0.74,
-      "place": "8 km NW of The Geysers, CA",
-      "time": 1798775998750,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486426"
-    },
-    {
-      "id": "aka2027aahvko",
-      "lon": -152.092,
-      "lat": 60.237,
-      "depth": 79.3,
-      "mag": 1.5,
-      "place": "31 km NW of Ninilchik, Alaska",
-      "time": 1798775675444,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aahvko"
-    },
-    {
-      "id": "aka2027aahufk",
-      "lon": -151.271,
-      "lat": 59.892,
-      "depth": 44.2,
-      "mag": 2.4,
-      "place": "17 km N of Fritz Creek, Alaska",
-      "time": 1798775593647,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aahufk"
-    },
-    {
-      "id": "nc75486421",
-      "lon": -123.636329650879,
-      "lat": 39.615665435791,
-      "depth": -0.600000023841858,
-      "mag": 2.05,
-      "place": "15 km WSW of Laytonville, CA",
-      "time": 1798775573190,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486421"
-    },
-    {
-      "id": "aka2027aahrse",
-      "lon": -148.902,
-      "lat": 63.773,
-      "depth": 0,
-      "mag": 3,
-      "place": "4 km N of Denali Park, Alaska",
-      "time": 1798775419193,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aahrse"
-    },
-    {
-      "id": "aka2027aahpxf",
-      "lon": -178.414,
-      "lat": 51.097,
-      "depth": 17.9,
-      "mag": 3.8,
-      "place": "150 km SW of Adak, Alaska",
-      "time": 1798775301422,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aahpxf"
     }
   ]
 }
