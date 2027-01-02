@@ -1,16 +1,36 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T06:45:46Z",
-  "count": 179,
+  "updated": "2027-01-02T07:01:09Z",
+  "count": 180,
   "points": [
     {
+      "id": "aka2027acjwhi",
+      "lon": -158.987,
+      "lat": 55.49,
+      "depth": 53.6,
+      "mag": 2.8,
+      "place": "47 km SSE of Perryville, Alaska",
+      "time": 1798872896625,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acjwhi"
+    },
+    {
+      "id": "aka2027acjnwf",
+      "lon": -150.746,
+      "lat": 62.023,
+      "depth": 68.5,
+      "mag": 2.2,
+      "place": "34 km E of Skwentna, Alaska",
+      "time": 1798872309358,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027acjnwf"
+    },
+    {
       "id": "nn00928733",
-      "lon": -118.6278,
-      "lat": 38.7156,
-      "depth": 2.478,
-      "mag": 3.98,
+      "lon": -118.629,
+      "lat": 38.7227,
+      "depth": 6.2933,
+      "mag": 3.75,
       "place": "13 km NE of Walker Lake, Nevada",
-      "time": 1798871888714,
+      "time": 1798871889478,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928733"
     },
     {
@@ -1782,16 +1802,6 @@
       "place": "8 km NW of The Geysers, CA",
       "time": 1798786974580,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486471"
-    },
-    {
-      "id": "us7000u9qi",
-      "lon": 172.7618,
-      "lat": -22.9587,
-      "depth": 10,
-      "mag": 5,
-      "place": "southeast of the Loyalty Islands",
-      "time": 1798786455215,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi"
     }
   ]
 }
