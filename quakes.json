@@ -1,8 +1,28 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T01:45:49Z",
-  "count": 175,
+  "updated": "2027-01-02T02:01:09Z",
+  "count": 177,
   "points": [
+    {
+      "id": "ci41382879",
+      "lon": -116.73567,
+      "lat": 33.515,
+      "depth": 3.49,
+      "mag": 0.99,
+      "place": "7 km SW of Anza, CA",
+      "time": 1798854960530,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382879"
+    },
+    {
+      "id": "nc75486896",
+      "lon": -122.842163085938,
+      "lat": 38.8228340148926,
+      "depth": 1.99000000953674,
+      "mag": 0.91,
+      "place": "9 km NW of The Geysers, CA",
+      "time": 1798854916020,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486896"
+    },
     {
       "id": "ci41382871",
       "lon": -116.71917,
@@ -322,6 +342,16 @@
       "place": "8 km SSE of Piedecuesta, Colombia",
       "time": 1798838211422,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8"
+    },
+    {
+      "id": "aka2027abqlbf",
+      "lon": -162.374,
+      "lat": 54.174,
+      "depth": 4.8,
+      "mag": 3.4,
+      "place": "98 km S of King Cove, Alaska",
+      "time": 1798837931879,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abqlbf"
     },
     {
       "id": "aka2027abqbvf",
@@ -1742,16 +1772,6 @@
       "place": "91 km NNW of Aleneva, Alaska",
       "time": 1798768922166,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaebvb"
-    },
-    {
-      "id": "nc75486381",
-      "lon": -122.764167785645,
-      "lat": 38.8224983215332,
-      "depth": 1.88999998569489,
-      "mag": 1.22,
-      "place": "4 km W of Cobb, CA",
-      "time": 1798768565410,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486381"
     }
   ]
 }
