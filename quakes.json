@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T04:01:11Z",
-  "count": 178,
+  "updated": "2027-01-02T04:15:48Z",
+  "count": 179,
   "points": [
+    {
+      "id": "ci41382911",
+      "lon": -116.54367,
+      "lat": 33.4575,
+      "depth": 10.07,
+      "mag": 0.94,
+      "place": "16 km SE of Anza, CA",
+      "time": 1798862936200,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382911"
+    },
     {
       "id": "aka2027acdybm",
       "lon": -152.453,
@@ -492,6 +502,16 @@
       "place": "54 km W of Nanwalek, Alaska",
       "time": 1798839098708,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027abrbuj"
+    },
+    {
+      "id": "av94574613",
+      "lon": -167.123,
+      "lat": 53.5748333333333,
+      "depth": 8.69,
+      "mag": 1.68,
+      "place": "51 km SW of Unalaska, Alaska",
+      "time": 1798838689310,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94574613"
     },
     {
       "id": "aka2027abqrcs",
@@ -1772,16 +1792,6 @@
       "place": "49 km NW of Ninilchik, Alaska",
       "time": 1798776990887,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2027aaiole"
-    },
-    {
-      "id": "av94573918",
-      "lon": -153.046833333333,
-      "lat": 60.0545,
-      "depth": 1.62,
-      "mag": -0.34,
-      "place": "66 km ENE of Pedro Bay, Alaska",
-      "time": 1798776288770,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94573918"
     }
   ]
 }
