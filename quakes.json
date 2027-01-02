@@ -1,8 +1,18 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T03:15:47Z",
-  "count": 183,
+  "updated": "2027-01-02T03:31:00Z",
+  "count": 182,
   "points": [
+    {
+      "id": "nc75486926",
+      "lon": -122.775169372559,
+      "lat": 38.7890014648438,
+      "depth": -0.280000001192093,
+      "mag": 1.06,
+      "place": "2 km NW of The Geysers, CA",
+      "time": 1798859694340,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486926"
+    },
     {
       "id": "ci41382903",
       "lon": -117.449,
@@ -1812,26 +1822,6 @@
       "place": "8 km SSE of Maria Antonia, Puerto Rico",
       "time": 1798774787900,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542698"
-    },
-    {
-      "id": "nc75486406",
-      "lon": -122.818496704102,
-      "lat": 38.8348350524902,
-      "depth": 1.60000002384186,
-      "mag": 0.55,
-      "place": "8 km NW of The Geysers, CA",
-      "time": 1798774040760,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486406"
-    },
-    {
-      "id": "nc75486401",
-      "lon": -122.853500366211,
-      "lat": 38.8251647949219,
-      "depth": 2.20000004768372,
-      "mag": 0.64,
-      "place": "10 km WNW of The Geysers, CA",
-      "time": 1798773597430,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486401"
     }
   ]
 }
