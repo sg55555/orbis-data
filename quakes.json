@@ -1,8 +1,28 @@
 {
   "layer": "quakes",
-  "updated": "2027-01-02T06:30:58Z",
-  "count": 178,
+  "updated": "2027-01-02T06:45:46Z",
+  "count": 179,
   "points": [
+    {
+      "id": "nn00928733",
+      "lon": -118.6278,
+      "lat": 38.7156,
+      "depth": 2.478,
+      "mag": 3.98,
+      "place": "13 km NE of Walker Lake, Nevada",
+      "time": 1798871888714,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928733"
+    },
+    {
+      "id": "nc75486971",
+      "lon": -121.123832702637,
+      "lat": 35.7186660766602,
+      "depth": 6.76000022888184,
+      "mag": 0.92,
+      "place": "10 km NE of San Simeon, CA",
+      "time": 1798871586040,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75486971"
+    },
     {
       "id": "nc75486966",
       "lon": -118.845497131348,
@@ -1772,16 +1792,6 @@
       "place": "southeast of the Loyalty Islands",
       "time": 1798786455215,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi"
-    },
-    {
-      "id": "us7000u9qg",
-      "lon": 157.412,
-      "lat": -57.3748,
-      "depth": 10,
-      "mag": 5.1,
-      "place": "Macquarie Island region",
-      "time": 1798785889406,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg"
     }
   ]
 }
